@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+runs/
+work/
+output/
+*.png
+.DS_Store
+GITHUB_URL.txt
