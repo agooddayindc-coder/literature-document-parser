@@ -1,5 +1,7 @@
 # literature-document-parser
 
+Repository: <https://github.com/agooddayindc-coder/literature-document-parser>
+
 Turn a real scholarly PDF into a **source-located paper model**: title, authors,
 abstract, a section tree with paragraphs, tables with merged cells, figure and
 caption links, numbered equations, references, running heads and footnotes — each

@@ -191,3 +191,5 @@ never overwrites an unrelated `result.json` at the output root.
 | `scripts/render_page.py` | Optional page or crop rendering (needs PyMuPDF) |
 | `examples/demo.py` | Self-contained synthetic two-column example |
 | `requirements.txt` | Pinned dependency range |
+
+Source and issue tracker: <https://github.com/agooddayindc-coder/literature-document-parser>
