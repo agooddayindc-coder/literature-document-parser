@@ -1,0 +1,3 @@
+pdfplumber>=0.11,<0.12
+# optional, page rendering only:
+# pymupdf>=1.24
