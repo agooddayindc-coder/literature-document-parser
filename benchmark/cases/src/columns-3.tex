@@ -1,0 +1,40 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=16mm]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{TRIHEADMARK}
+\fancyfoot[C]{TRI \thepage}
+\setlength{\parindent}{0pt}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Three Column Layout Probe}\\[4pt]
+{\small Institute of Multi Column Studies}
+\end{center}
+\vspace{6pt}
+\noindent
+\begin{minipage}[t]{0.315\textwidth}
+\textbf{1 Alpha}\par\smallskip
+The token OSPREY opens the first of the three columns. The quick brown fox jumps over the lazy dog and keeps running until this column ends. Reading order must follow the column, not the row.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.315\textwidth}
+\textbf{2 Bravo}\par\smallskip
+The token KITE opens the second column. It must not appear before OSPREY and it must not appear after HARRIER. A row-wise reader will interleave the three columns and fail this check.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.315\textwidth}
+\textbf{3 Charlie}\par\smallskip
+The token HARRIER opens the third column. A parser that reads across the page row by row will interleave these three tokens instead of finishing one column first.
+\end{minipage}
+
+\vspace{18pt}
+\noindent
+\begin{minipage}[t]{0.315\textwidth}
+Left block continues with a short paragraph that describes the first measurement set and ends with the token PUFFIN.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.315\textwidth}
+Middle block continues with a short paragraph that describes the second measurement set and ends with the token GUILLEMOT.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.315\textwidth}
+Right block continues with a short paragraph that describes the third measurement set and ends with the token RAZORBILL.
+\end{minipage}
+\end{document}

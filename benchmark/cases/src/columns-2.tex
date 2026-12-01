@@ -1,0 +1,118 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[a4paper,margin=18mm,top=22mm,bottom=20mm]{geometry}
+\usepackage{booktabs,multirow,graphicx,amsmath,amssymb}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{RUNHEADMARK Journal of Layout Testing}
+\fancyfoot[C]{PAGEBOTTOMMARK \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\setlength{\columnsep}{7mm}
+\setlength{\parindent}{1.4em}
+\title{\vspace{-1.2cm}\LARGE Reading Order and Structure in Two Column Research Papers}
+\author{Ada Lovelace\textsuperscript{1} and Grace Hopper\textsuperscript{2}\\[2pt]
+\small \textsuperscript{1}Department of Document Engineering, Analytical University, London, UK\\
+\small \textsuperscript{2}Institute of Reading Systems, Computational College, Boston, USA}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+\noindent We test whether a parser keeps the left column before the right column, keeps running heads out of the body, and recovers a table with merged cells. The token KESTREL belongs to the first column and the token MERLIN belongs to the second column. The footnote marker belongs to the first page.
+\end{abstract}
+\section{Introduction}
+\noindent Column order is the first thing a reader notices and the first thing a naive extractor destroys.\footnote{FOOTNOTEMARK{} This footnote belongs to page one and explains the marker.} This paragraph is deliberately long enough to fill the first column of the page, so that a reader who follows the text reaches the token KESTREL at the bottom of the left column before meeting the token MERLIN at the top of the right column. The sentence continues with ordinary words about reading, layout, geometry and the order in which a person moves the eyes across a printed page. A parser that interleaves rows from the two columns will meet MERLIN before KESTREL and will therefore fail this check. We keep writing until the column is full, adding clauses about typography, justification, hyphenation and the quiet work of typesetting, so that the first column ends near the bottom of the page and the second column begins at its top.
+\section{Methods}
+\subsection{Extraction pipeline}
+We read words, group them into lines, and assign every line to a column. The token OSPREY belongs to the Methods subsection. A vertical projection finds the gutter between columns and a horizontal projection finds the bands between floats.
+\subsubsection{Column assignment}
+The token IBIS belongs to the third level heading text and follows OSPREY. The assignment uses geometry only and never the order in which glyphs happen to be stored in the file.
+\subsection{Table recovery}
+Table~\ref{tab:spans} contains merged cells. Table~\ref{tab:long} continues on the following page.
+\begin{equation}
+\alpha_{i}^{2}+\beta \geq \sum_{j=1}^{N}\gamma_{j}-\Delta x
+\label{eq:one}
+\end{equation}
+Equation~\ref{eq:one} must keep its Greek letters, its superscript and its number.
+\section{Results}
+The token PETREL reports the first experiment. The token CURLEW reports the second experiment. Both tokens belong to the Results section and appear after the Methods section.
+\section{Discussion}
+The token GANNET closes the argument. A parser that drops a column or a page loses GANNET and breaks the sentence that carries it.
+\begin{table}[t]
+\centering
+\caption{Spanning table with merged header cells and a merged row label}
+\label{tab:spans}
+\begin{tabular}{lccc}
+\toprule
+\multirow{2}{*}{Group} & \multicolumn{2}{c}{Condition} & \multirow{2}{*}{Value} \\
+\cmidrule(lr){2-3}
+ & Control & Treated & \\
+\midrule
+Alpha & 1.25 & 2.50 & 3.75 \\
+Beta & 4.00 & 5.25 & 6.50 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure}[t]
+\centering
+\rule{0.95\linewidth}{3.2cm}
+\caption{Vector figure drawn as a rule. The token FIGMARK belongs to this caption.}
+\label{fig:one}
+\end{figure}
+\begin{thebibliography}{9}
+\bibitem{one} Lovelace A. Notes on the analytical engine. Scientific Memoirs. 1843;3:666--731.
+\bibitem{two} Hopper G. The education of a computer. Proceedings of the ACM. 1952;1:243--249. doi:10.1145/609784.609818
+\bibitem{three} Knuth DE. The TeXbook. Reading, MA: Addison-Wesley; 1984.
+\bibitem{four} Tufte ER. The Visual Display of Quantitative Information. Cheshire, CT: Graphics Press; 1983.
+\bibitem{five} Saltzer JH. Reading order in multi column documents. Journal of Documentation. 1992;48(2):111--130.
+\end{thebibliography}
+\onecolumn
+\clearpage
+\section*{Appendix: long table}
+\begin{table}[h]
+\centering
+\caption{Long table that continues on the following page}
+\label{tab:long}
+\begin{tabular}{lll}
+\toprule
+Sample & Reading & Note \\
+\midrule
+S01 & 11.2 & first block \\
+S02 & 12.4 & second block \\
+S03 & 13.6 & third block \\
+S04 & 14.8 & fourth block \\
+S05 & 16.0 & fifth block \\
+S06 & 17.2 & sixth block \\
+S07 & 18.4 & seventh block \\
+S08 & 19.6 & eighth block \\
+S09 & 20.8 & ninth block \\
+S10 & 22.0 & tenth block \\
+S11 & 23.2 & eleventh block \\
+S12 & 24.4 & twelfth block \\
+S13 & 25.6 & thirteenth block \\
+S14 & 26.8 & fourteenth block \\
+S15 & 28.0 & fifteenth block \\
+S16 & 29.2 & sixteenth block \\
+S17 & 30.4 & seventeenth block \\
+S18 & 31.6 & eighteenth block \\
+S19 & 32.8 & nineteenth block \\
+S20 & 34.0 & twentieth block \\
+S21 & 35.2 & twenty-first block \\
+S22 & 36.4 & twenty-second block \\
+S23 & 37.6 & twenty-third block \\
+S24 & 38.8 & twenty-fourth block \\
+S25 & 40.0 & twenty-fifth block \\
+S26 & 41.2 & twenty-sixth block \\
+S27 & 42.4 & twenty-seventh block \\
+S28 & 43.6 & twenty-eighth block \\
+S29 & 44.8 & twenty-ninth block \\
+S30 & 46.0 & thirtieth block \\
+S31 & 47.2 & thirty-first block \\
+S32 & 48.4 & thirty-second block \\
+S33 & 49.6 & thirty-third block \\
+S34 & 50.8 & thirty-fourth block \\
+S35 & 52.0 & thirty-fifth block \\
+\bottomrule
+\end{tabular}
+\end{table}
+\end{document}

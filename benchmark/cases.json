@@ -1,0 +1,90 @@
+{
+  "schema": "layout-benchmark/v1",
+  "cases": [
+    {
+      "id": "two-column",
+      "pdf": "cases/src/columns-2.pdf",
+      "note": "LaTeX twocolumn article: floats, booktabs table with merged header cells, numbered equation, footnote, running head and footer, references, long table on a later page.",
+      "sentences": [
+        "Column order is the first thing a reader notices and the first thing a naive extractor destroys.",
+        "We read words, group them into lines, and assign every line to a column.",
+        "The token IBIS belongs to the third level heading text and follows OSPREY.",
+        "The token PETREL reports the first experiment."
+      ],
+      "order": [
+        [
+          "The token IBIS belongs",
+          "The token PETREL reports"
+        ],
+        [
+          "2.1.1 Column assignment",
+          "3 Results"
+        ],
+        [
+          "The token CURLEW reports",
+          "The token GANNET closes"
+        ]
+      ],
+      "absent": [
+        "RUNHEADMARK",
+        "PAGEBOTTOMMARK"
+      ],
+      "table_cells": [
+        "Condition",
+        "Control",
+        "Treated",
+        "1.25",
+        "3.75",
+        "S01",
+        "S35"
+      ],
+      "sections": [
+        "1 Introduction",
+        "2 Methods",
+        "2.1 Extraction pipeline",
+        "3 Results",
+        "4 Discussion",
+        "References"
+      ],
+      "equations": [
+        "1"
+      ]
+    },
+    {
+      "id": "three-column",
+      "pdf": "cases/src/columns-3.pdf",
+      "note": "Three side-by-side minipage columns with a running head and footer; a row-wise reader interleaves the three columns.",
+      "sentences": [
+        "The token OSPREY opens the first of the three columns.",
+        "The token KITE opens the second column.",
+        "The token HARRIER opens the third column.",
+        "Middle block continues with a short paragraph that describes the second measurement set and ends with the token GUILLEMOT."
+      ],
+      "order": [
+        [
+          "the token PUFFIN",
+          "the token GUILLEMOT"
+        ],
+        [
+          "the token GUILLEMOT",
+          "the token RAZORBILL"
+        ],
+        [
+          "The token OSPREY opens",
+          "The token KITE opens"
+        ]
+      ],
+      "absent": [
+        "TRIHEADMARK",
+        "TRI 1"
+      ],
+      "table_cells": [],
+      "sections": [
+        "1 Alpha",
+        "2 Bravo",
+        "3 Charlie"
+      ],
+      "equations": []
+    }
+  ]
+}
