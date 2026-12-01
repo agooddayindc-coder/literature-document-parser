@@ -5,7 +5,7 @@ abstract, a section tree with paragraphs, tables with merged cells, figure and
 caption links, numbered equations, references, running heads and footnotes — each
 item carrying its page and bounding box.
 
-It is an Agent Skill: a `SKILL.md`, five small Python modules and one example. It
+It is an Agent Skill: a `SKILL.md`, eight small Python modules and one example. It
 works offline with `pdfplumber`; PyMuPDF is optional and only used for rendering
 a page or crop.
 
