@@ -1,0 +1,11 @@
+# Optional extraction backends: the scripts run with any one of these.
+#   1. pymupdf         (preferred; font spans, image boxes, rendering)
+#   2. pdfplumber      (pure Python; installed by this file)
+#   3. poppler         (pdftotext + pdfinfo on PATH, no Python package)
+pdfplumber>=0.11,<0.12
+
+# Uncomment only when the environment may install compiled wheels:
+# pymupdf>=1.24,<3
+
+# Optional: full JSON Schema validation in check_delivery.py.
+# jsonschema>=4,<5
