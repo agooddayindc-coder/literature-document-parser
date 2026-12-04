@@ -1,0 +1,155 @@
+{
+  "checked_at": "2026-12-04T08:11:44.183305+00:00",
+  "authentication": "none: no cookies or Authorization headers",
+  "source_commit": "98e07989c70867e11e271c6b82e4ef11cd0ebfd7",
+  "github_url": "https://github.com/agooddayindc-coder/literature-document-parser/tree/main/pdf-column-evidence",
+  "web_http_status": 200,
+  "web_contains_SKILL_md": true,
+  "repository_visibility": "public",
+  "file_count": 20,
+  "files": [
+    {
+      "path": "pdf-column-evidence/GITHUB_URL.txt",
+      "http_status": 200,
+      "local_sha256": "0fee851ba41aae55a767f29293d6ba9fb7a53667f6357932a34e5fb5423aef89",
+      "remote_sha256": "0fee851ba41aae55a767f29293d6ba9fb7a53667f6357932a34e5fb5423aef89",
+      "bytes_match": true
+    },
+    {
+      "path": "pdf-column-evidence/LICENSE",
+      "http_status": 200,
+      "local_sha256": "0292507ae3dd5eebb8e50afe0a6d0fa6db356bd2fbd617caf8606b2ac0e76743",
+      "remote_sha256": "0292507ae3dd5eebb8e50afe0a6d0fa6db356bd2fbd617caf8606b2ac0e76743",
+      "bytes_match": true
+    },
+    {
+      "path": "pdf-column-evidence/README.md",
+      "http_status": 200,
+      "local_sha256": "f0eb0d06bd0280c6c367817e8bdaafbcbe1a8a11f5b0cda702430bd4928edaa5",
+      "remote_sha256": "f0eb0d06bd0280c6c367817e8bdaafbcbe1a8a11f5b0cda702430bd4928edaa5",
+      "bytes_match": true
+    },
+    {
+      "path": "pdf-column-evidence/requirements.txt",
+      "http_status": 200,
+      "local_sha256": "ac8d5477454889e6a730b8cc0b27699ad969d3988029386af2867ef62b33da4c",
+      "remote_sha256": "ac8d5477454889e6a730b8cc0b27699ad969d3988029386af2867ef62b33da4c",
+      "bytes_match": true
+    },
+    {
+      "path": "pdf-column-evidence/SKILL.md",
+      "http_status": 200,
+      "local_sha256": "7d8f568bef7b4d013fc5c8301a4271e66fc2a32fddc7418cde4bbc29aa089105",
+      "remote_sha256": "7d8f568bef7b4d013fc5c8301a4271e66fc2a32fddc7418cde4bbc29aa089105",
+      "bytes_match": true
+    },
+    {
+      "path": "pdf-column-evidence/examples/make_example.py",
+      "http_status": 200,
+      "local_sha256": "c2d9018f5695f0e56988be7a6cff1a01d678323377a554ebcc079b0088be3aa2",
+      "remote_sha256": "c2d9018f5695f0e56988be7a6cff1a01d678323377a554ebcc079b0088be3aa2",
+      "bytes_match": true
+    },
+    {
+      "path": "pdf-column-evidence/references/method.md",
+      "http_status": 200,
+      "local_sha256": "f08a4de83fed9f9613628c3a6b0f117fb9b291b221e8ed2f832aa1a43c1f482c",
+      "remote_sha256": "f08a4de83fed9f9613628c3a6b0f117fb9b291b221e8ed2f832aa1a43c1f482c",
+      "bytes_match": true
+    },
+    {
+      "path": "pdf-column-evidence/scripts/check_delivery.py",
+      "http_status": 200,
+      "local_sha256": "ba1ce1f290e9d7325ac4573aaea766412fde056764c017c25c11d98beab42b8e",
+      "remote_sha256": "ba1ce1f290e9d7325ac4573aaea766412fde056764c017c25c11d98beab42b8e",
+      "bytes_match": true
+    },
+    {
+      "path": "pdf-column-evidence/scripts/pdf_flow.py",
+      "http_status": 200,
+      "local_sha256": "4b45f84ce6a771a6f8a63805d4cf6fa956fdfa7ed6c8f0b353a55a3bf41b0701",
+      "remote_sha256": "4b45f84ce6a771a6f8a63805d4cf6fa956fdfa7ed6c8f0b353a55a3bf41b0701",
+      "bytes_match": true
+    },
+    {
+      "path": "audits/2026-12-04/package-check.json",
+      "http_status": 200,
+      "local_sha256": "690c98f3ca11c9fb5b13231450f1bfe75908db963c2603e604444b90e0d7d3bf",
+      "remote_sha256": "690c98f3ca11c9fb5b13231450f1bfe75908db963c2603e604444b90e0d7d3bf",
+      "bytes_match": true
+    },
+    {
+      "path": "audits/2026-12-04/preflight-summary.json",
+      "http_status": 200,
+      "local_sha256": "ce3f087ef49c7e6d3ef91bc79ad1dc35aba75b77471b53453ea10ff721910f80",
+      "remote_sha256": "ce3f087ef49c7e6d3ef91bc79ad1dc35aba75b77471b53453ea10ff721910f80",
+      "bytes_match": true
+    },
+    {
+      "path": "audits/2026-12-04/README.md",
+      "http_status": 200,
+      "local_sha256": "2b00ecbaf053353df4a0dfb30b364ac31e7ee9ba9c208595af978d0948931fb1",
+      "remote_sha256": "2b00ecbaf053353df4a0dfb30b364ac31e7ee9ba9c208595af978d0948931fb1",
+      "bytes_match": true
+    },
+    {
+      "path": "audits/2026-12-04/REPORT.md",
+      "http_status": 200,
+      "local_sha256": "14a2f2e6054773e4f9b194607125731cbba59591d14e834c9753369f6f8a385b",
+      "remote_sha256": "14a2f2e6054773e4f9b194607125731cbba59591d14e834c9753369f6f8a385b",
+      "bytes_match": true
+    },
+    {
+      "path": "audits/2026-12-04/validation/audit_behavior.py",
+      "http_status": 200,
+      "local_sha256": "72c73fcbc27e5e2cdf7743a0ebf0945082688a99bf10725e23f74d1920088b90",
+      "remote_sha256": "72c73fcbc27e5e2cdf7743a0ebf0945082688a99bf10725e23f74d1920088b90",
+      "bytes_match": true
+    },
+    {
+      "path": "audits/2026-12-04/validation/prepare_inputs.py",
+      "http_status": 200,
+      "local_sha256": "7f0953291e40d0562aa1f17b002ef52f19463bcd6d3537cd882ed14ad6788a62",
+      "remote_sha256": "7f0953291e40d0562aa1f17b002ef52f19463bcd6d3537cd882ed14ad6788a62",
+      "bytes_match": true
+    },
+    {
+      "path": "audits/2026-12-04/validation/real-anchors.json",
+      "http_status": 200,
+      "local_sha256": "4caa7575cb7b129870851f6feb8adfa29c8862b053434a0f9a244b455daa9c57",
+      "remote_sha256": "4caa7575cb7b129870851f6feb8adfa29c8862b053434a0f9a244b455daa9c57",
+      "bytes_match": true
+    },
+    {
+      "path": "audits/2026-12-04/validation/results.json",
+      "http_status": 200,
+      "local_sha256": "6cabda8cf34618751a738ba545d73b4703f8ceda380e2479c70f8383520e533f",
+      "remote_sha256": "6cabda8cf34618751a738ba545d73b4703f8ceda380e2479c70f8383520e533f",
+      "bytes_match": true
+    },
+    {
+      "path": "audits/2026-12-04/validation/run_validation.py",
+      "http_status": 200,
+      "local_sha256": "03713d215d1a448687470c07812df13cff59652df3a67dcd5c44323197650147",
+      "remote_sha256": "03713d215d1a448687470c07812df13cff59652df3a67dcd5c44323197650147",
+      "bytes_match": true
+    },
+    {
+      "path": "audits/2026-12-04/validation/behavior-fixed/results.json",
+      "http_status": 200,
+      "local_sha256": "268ea14a9c4672187c97a860e2c2050821c3a60e6a2fa621dcd54c91028f0e45",
+      "remote_sha256": "268ea14a9c4672187c97a860e2c2050821c3a60e6a2fa621dcd54c91028f0e45",
+      "bytes_match": true
+    },
+    {
+      "path": "audits/2026-12-04/validation/behavior-original/results.json",
+      "http_status": 200,
+      "local_sha256": "b91765c197d0723f2e305dd5e4508bf69b00ff1ccde7ef818fd939e290d42236",
+      "remote_sha256": "b91765c197d0723f2e305dd5e4508bf69b00ff1ccde7ef818fd939e290d42236",
+      "bytes_match": true
+    }
+  ],
+  "zip_sha256": "7b6d5a6326ce33d01e9e8a9feb3c8070590809414b2b582bb7826e923929bced",
+  "bonus_status": "not assessed by platform for this version",
+  "status": "pass"
+}
