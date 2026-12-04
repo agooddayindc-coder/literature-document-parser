@@ -1,0 +1,11 @@
+{
+  "status": "dry_run",
+  "bundle_sha256": "3a5f5fed402ac322f49d88d6a6d5e229b674fd2175252279a1aaecb00557ba51",
+  "bundle_bytes": 5130662,
+  "outputs_and_results_match_skill_manifest": true,
+  "resource_count": 9,
+  "trace_validation": true,
+  "formal_submission_created": false,
+  "model": "gpt-6-astra",
+  "harness": "Codex"
+}

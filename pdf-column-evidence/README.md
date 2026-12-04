@@ -1,6 +1,8 @@
-# PDF Column Evidence 1.1.0
+# PDF Column Evidence 1.1.1
 
 Public source for this submission: https://github.com/agooddayindc-coder/literature-document-parser/tree/main/pdf-column-evidence
+
+Audit and reproducible local checks: [2026-12-04 audit](https://github.com/agooddayindc-coder/literature-document-parser/tree/main/audits/2026-12-04). Version 1.1.1 fixes crashes on pages with no body text and rejects unusable Poppler version probes. Local tests include synthetic two/three-column layouts and selected prose anchors from two real papers; they do not establish Agent-level improvement or an official score. Original PDF order already matches the selected real-paper anchors. Table cells, formulas, figure relationships and OCR still need the separate review described below.
 
 Challenge: `product-arena-08-3027d350` (scientific PDF document parsing). This directory is the complete standalone submission; `GITHUB_URL.txt` points here and names `SKILL.md` as its entry point. Copy this directory's contents, including `GITHUB_URL.txt`, into the submission root when packaging. The repository root contains a separate earlier work.
 
@@ -12,13 +14,13 @@ Python 3.9+ standard library plus **any one** extraction backend:
 
 | Backend | Requirement | Notes |
 | --- | --- | --- |
-| `pymupdf` | `pymupdf` (legacy import `fitz`) | Preferred. Font spans, per-line direction, image boxes, rendering. Tested with 2.2 on Python 3.13. Intended range `>=1.24,<3`. |
-| `pdfplumber` | `pdfplumber` (`>=0.11,<0.12`) | Pure-Python fallback; word boxes regrouped into lines. No font flags, no per-line direction. Tested with 0.11.9. |
-| `poppler` | `pdftotext`, `pdfinfo` on PATH | Last resort; `pdftotext -bbox-layout` XML. Also needs `pdftoppm` for previews. Tested with 24.04. |
+| `pymupdf` | `pymupdf` (legacy import `fitz`) | Preferred. Font spans, per-line direction, image boxes, rendering. Rechecked with 2.0 on Python 3.13.13. Intended range `>=1.24,<3`. |
+| `pdfplumber` | `pdfplumber` (`>=0.11,<0.12`) | Word-based fallback; word boxes regrouped into lines. No font flags, no per-line direction. Tested with 0.11.9. |
+| `poppler` | `pdftotext`, `pdfinfo` on PATH | Last resort; `pdftotext -bbox-layout` XML. Also needs `pdftoppm` for previews. Rechecked with 26.09.0. |
 
 `--backend auto` (the default) tries them in that order and records every probe in `source.json`. `--backend pymupdf|pdfplumber|poppler` pins one and fails explicitly if it is unusable. `python scripts/pdf_flow.py probe` prints the environment report as JSON, including whether the platform tools `pdf-text-tool`, `pdf-render-tool` and `ocr-tool` are on PATH. If no backend is usable, the error lists each probe result instead of guessing.
 
-`requirements.txt` pins only `pdfplumber`, the smallest backend that is not a compiled extension; the other two are optional and are not installed implicitly. An executable found on PATH may still be unusable — the reader probes its version and fails explicitly.
+`requirements.txt` declares a compatible range for `pdfplumber`; its transitive dependencies may include compiled wheels. PyMuPDF and Poppler are optional alternatives and are not installed implicitly. An executable found on PATH may still be unusable — the reader probes its version and fails explicitly.
 
 - `jsonschema` is optional: with it, a case that supplies a JSON Schema is validated fully; without it, the checker verifies the schema's `required` keys and declared top-level types and reports `JSON_Schema_validation_unavailable` as a **warning**, not a failure. No external schema references are fetched.
 - OCR is not bundled. Use only available runtime OCR as described in SKILL.md; inability to OCR remains explicit.

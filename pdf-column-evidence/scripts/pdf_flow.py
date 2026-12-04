@@ -15,7 +15,7 @@ import sys
 import time
 import xml.etree.ElementTree as ET
 
-VERSION = "1.1.0"
+VERSION = "1.1.1"
 BACKENDS = ("pymupdf", "pdfplumber", "poppler")
 PLATFORM_TOOLS = ("pdf-text-tool", "pdf-render-tool", "ocr-tool")
 
@@ -72,7 +72,8 @@ def poppler_versions():
             continue
         text = (run.stdout + run.stderr).decode("utf-8", errors="replace")
         match = re.search(name + r"\s+version\s+([^\s]+)", text, re.I)
-        found[name] = match.group(1) if match else "unknown"
+        if run.returncode == 0 and match:
+            found[name] = match.group(1)
     return found
 
 
@@ -538,7 +539,8 @@ def order_page(page, repeated):
     # lines only count as cells when they are short relative to one text column;
     # prose in a narrow column is still full-width prose.
     columns = len(gutters) + 1
-    text_width = max(1.0, max(z["bbox"][2] for z in body) - min(z["bbox"][0] for z in body))
+    text_width = max(1.0, max((z["bbox"][2] for z in body), default=0.0)
+                     - min((z["bbox"][0] for z in body), default=0.0))
     column_width = text_width / columns
     page_fragments = [z for z in body if len(z["text"].strip()) <= 24
                       and z["bbox"][2] - z["bbox"][0] < page["width"] * .18]

@@ -1,0 +1,45 @@
+{
+  "work_directory": "AUDIT_ROOT\\validation\\runs\\run-1796371395112905000",
+  "tests_run": 23,
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "elapsed_seconds": 31.884,
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "pymupdf": "2.0",
+  "benchmark": {
+    "kind": "tool_level_same_extracted_input_NOT_agent_comparison",
+    "sample_count": 1,
+    "fixture": "original synthetic spanning two-column PDF",
+    "methods": {
+      "native_paint_order": {
+        "pairwise_order_errors": 56,
+        "possible_pairs": 561,
+        "exact_order": false,
+        "markers_preserved": 34,
+        "median_sort_ms_3_runs": 0.0003
+      },
+      "top_left_yx": {
+        "pairwise_order_errors": 56,
+        "possible_pairs": 561,
+        "exact_order": false,
+        "markers_preserved": 34,
+        "median_sort_ms_3_runs": 0.0229
+      },
+      "ablation_columns_without_spanning_bands": {
+        "pairwise_order_errors": 112,
+        "possible_pairs": 561,
+        "exact_order": false,
+        "markers_preserved": 34,
+        "median_sort_ms_3_runs": 0.0294
+      },
+      "skill_spanning_bands": {
+        "pairwise_order_errors": 0,
+        "possible_pairs": 561,
+        "exact_order": true,
+        "markers_preserved": 34,
+        "median_sort_ms_3_runs": 4.63
+      }
+    }
+  }
+}

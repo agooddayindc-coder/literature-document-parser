@@ -1,0 +1,23 @@
+{
+  "annotation_method": "Author inspected clean/numbered page images on 2026-12-04. IDs anchor selected paragraph/section starts in visual left-column-then-right-column order. Expected arrays are not derived from parser ordering.",
+  "limitations": ["Two English ACL papers with similar layouts, five selected pages; not a representative held-out benchmark.", "Selected prose anchors do not measure all glyphs, every line, table cells, formulas, or figure-internal labels.", "No independent or blinded Agent run, no same-model Agent A/B, no official fixed case. Three sort timing repeats are not three Agent repetitions.", "Native PDF paint order is included as a stronger baseline. Simple y/x sorting alone is an intentionally naive baseline.", "Local outputs and this benchmark are not formal answers and are excluded from Skill submission resources."],
+  "documents": {
+    "bert": {
+      "url": "https://aclanthology.org/N19-1423.pdf",
+      "sha256": "987545ffb087f1ece898142c403a516baeabeb70ce19089397fac6f7db12c3d4",
+      "page_anchors": {
+        "2": ["p0002-b0002-l0000", "p0002-b0003-l0000", "p0002-b0004-l0000", "p0002-b0005-l0001", "p0002-b0008-l0000", "p0002-b0009-l0000", "p0002-b0010-l0000", "p0002-b0012-l0000"],
+        "5": ["p0005-b0006-l0000", "p0005-b0007-l0000", "p0005-b0007-l0003", "p0005-b0007-l0004", "p0005-b0008-l0001", "p0005-b0011-l0000", "p0005-b0012-l0000", "p0005-b0013-l0001", "p0005-b0014-l0000"],
+        "12": ["p0012-b0001-l0000", "p0012-b0002-l0000", "p0012-b0004-l0000", "p0012-b0006-l0000", "p0012-b0008-l0000", "p0012-b0010-l0000", "p0012-b0012-l0000", "p0012-b0014-l0000", "p0012-b0016-l0000", "p0012-b0018-l0000", "p0012-b0022-l0001", "p0012-b0023-l0001", "p0012-b0024-l0001", "p0012-b0026-l0000", "p0012-b0031-l0000", "p0012-b0034-l0000", "p0012-b0036-l0000", "p0012-b0038-l0000", "p0012-b0040-l0000", "p0012-b0041-l0000"]
+      }
+    },
+    "scibert": {
+      "url": "https://aclanthology.org/D19-1371.pdf",
+      "sha256": "42e7bb57b92fbe6077c073edaffaf173728b7b685395700ac255ce0359344268",
+      "page_anchors": {
+        "2": ["p0002-b0001-l0000", "p0002-b0002-l0000", "p0002-b0003-l0000", "p0002-b0004-l0000", "p0002-b0005-l0000", "p0002-b0006-l0000", "p0002-b0007-l0000", "p0002-b0008-l0000", "p0002-b0009-l0000", "p0002-b0012-l0000", "p0002-b0013-l0000", "p0002-b0014-l0000", "p0002-b0015-l0000", "p0002-b0016-l0000", "p0002-b0017-l0000", "p0002-b0018-l0000"],
+        "3": ["p0003-b0001-l0000", "p0003-b0002-l0000", "p0003-b0003-l0000", "p0003-b0004-l0000", "p0003-b0005-l0000", "p0003-b0006-l0000", "p0003-b0007-l0000", "p0003-b0008-l0000", "p0003-b0009-l0000", "p0003-b0010-l0000", "p0003-b0011-l0000", "p0003-b0012-l0000", "p0003-b0013-l0000", "p0003-b0014-l0000", "p0003-b0015-l0000", "p0003-b0016-l0000", "p0003-b0017-l0000", "p0003-b0018-l0000"]
+      }
+    }
+  }
+}

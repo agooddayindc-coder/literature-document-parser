@@ -1,0 +1,57 @@
+{
+  "status": "pass",
+  "version": "1.1.1",
+  "file_count": 9,
+  "total_bytes": 76197,
+  "files": [
+    {
+      "path": "examples/make_example.py",
+      "bytes": 3346,
+      "sha256": "c2d9018f5695f0e56988be7a6cff1a01d678323377a554ebcc079b0088be3aa2"
+    },
+    {
+      "path": "GITHUB_URL.txt",
+      "bytes": 104,
+      "sha256": "0fee851ba41aae55a767f29293d6ba9fb7a53667f6357932a34e5fb5423aef89"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1089,
+      "sha256": "0292507ae3dd5eebb8e50afe0a6d0fa6db356bd2fbd617caf8606b2ac0e76743"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8007,
+      "sha256": "f0eb0d06bd0280c6c367817e8bdaafbcbe1a8a11f5b0cda702430bd4928edaa5"
+    },
+    {
+      "path": "references/method.md",
+      "bytes": 4218,
+      "sha256": "f08a4de83fed9f9613628c3a6b0f117fb9b291b221e8ed2f832aa1a43c1f482c"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 502,
+      "sha256": "ac8d5477454889e6a730b8cc0b27699ad969d3988029386af2867ef62b33da4c"
+    },
+    {
+      "path": "scripts/check_delivery.py",
+      "bytes": 10283,
+      "sha256": "ba1ce1f290e9d7325ac4573aaea766412fde056764c017c25c11d98beab42b8e"
+    },
+    {
+      "path": "scripts/pdf_flow.py",
+      "bytes": 38885,
+      "sha256": "4b45f84ce6a771a6f8a63805d4cf6fa956fdfa7ed6c8f0b353a55a3bf41b0701"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 9763,
+      "sha256": "7d8f568bef7b4d013fc5c8301a4271e66fc2a32fddc7418cde4bbc29aa089105"
+    }
+  ],
+  "zip_bytes": 27519,
+  "zip_sha256": "7b6d5a6326ce33d01e9e8a9feb3c8070590809414b2b582bb7826e923929bced",
+  "independent_unpack_exact_marker_order": true,
+  "zip_name": "pdf-column-evidence-audited-1.1.1.zip"
+}

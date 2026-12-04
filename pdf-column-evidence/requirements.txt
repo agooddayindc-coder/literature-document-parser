@@ -1,6 +1,6 @@
 # Optional extraction backends: the scripts run with any one of these.
 #   1. pymupdf         (preferred; font spans, image boxes, rendering)
-#   2. pdfplumber      (pure Python; installed by this file)
+#   2. pdfplumber      (word-based fallback; dependencies may include binary wheels)
 #   3. poppler         (pdftotext + pdfinfo on PATH, no Python package)
 pdfplumber>=0.11,<0.12
 
